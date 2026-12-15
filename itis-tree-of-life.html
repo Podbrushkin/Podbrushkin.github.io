@@ -621,7 +621,7 @@
       var pngLayer = new ol.layer.Tile({
           source: new ol.source.XYZ({
             tileSize: 512,
-            url: 'https://s3.ru1.storage.beget.cloud/4526a8c108c2-tiles-maybe/itis1105-tiles/{z}/{x}/{y}.png',
+            url: 'https://s3.ru1.storage.beget.cloud/4526a8c108c2-tiles/itis20251105/tiles/{z}/{x}/{y}.webp',
             //url: './tiles/{z}/{x}/{y}.png',
             projection: projection,
 			//extent: extent,
@@ -680,7 +680,7 @@
             declutter: declutterGlobal,
             source: new ol.source.VectorTile({
               format: new ol.format.MVT({idProperty: 'id'}),
-              url: 'https://s3.ru1.storage.beget.cloud/4526a8c108c2-tiles-maybe/itis1105-tilesMeta/{z}/{x}/{y}.pbf',
+              url: 'https://s3.ru1.storage.beget.cloud/4526a8c108c2-tiles/itis20251105/tilesMeta/{z}/{x}/{y}.pbf',
 			  //url: './tilesMeta/{z}/{x}/{y}.pbf',
               tileLoadFunction: tileLoadFunction,
               projection: projection,
