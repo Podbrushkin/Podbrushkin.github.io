@@ -628,7 +628,8 @@
 
           return new ol.source.XYZ({
             //tileSize: 512,    // 768, aligns with pbfLayer on zooming
-            url: 'https://s3.ru1.storage.beget.cloud/4526a8c108c2-tiles-maybe/ncbi1218-tiles/{z}/{x}/{y}.png',
+            // url: 'https://s3.ru1.storage.beget.cloud/4526a8c108c2-tiles-maybe/ncbi1218-tiles/{z}/{x}/{y}.png',
+            url: 'https://s3.ru1.storage.beget.cloud/4526a8c108c2-tiles/ncbi20251218/tiles/{z}/{x}/{y}.webp',
             //url: './tiles/{z}/{x}/{y}.png',
             //projection: projection,
 			//extent: extent,
@@ -697,7 +698,7 @@
             source: new ol.source.VectorTile({
               //tileSize: pbfTileSize,
               format: new ol.format.MVT({idProperty: 'id'}),
-              url: 'https://s3.ru1.storage.beget.cloud/4526a8c108c2-tiles-maybe/ncbi1218-tilesMeta/{z}/{x}/{y}.pbf',
+              url: 'https://s3.ru1.storage.beget.cloud/4526a8c108c2-tiles/ncbi20251218/tilesMeta/{z}/{x}/{y}.pbf',
 			  //url: './tilesMeta/{z}/{x}/{y}.pbf',
               tileLoadFunction: tileLoadFunction,
               //projection: projection,
